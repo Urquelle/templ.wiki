@@ -27,15 +27,23 @@
             <table>
                 <tr>
                     <td>travis build:</td>
-                    <td>[![Travis Status](https://travis-ci.org/NoobSaibot/templ.svg?branch=dev)](https://travis-ci.org/NoobSaibot/templ)</td>
+                    <td>
+                        <a href="https://travis-ci.org/NoobSaibot/templ">
+                            <img src="https://travis-ci.org/NoobSaibot/templ.svg?branch=dev" />
+                        </a>
+                    </td>
                 </tr>
                 <tr>
                     <td>appveyor build:</td>
-                    <td>[![Build status](https://ci.appveyor.com/api/projects/status/d5vpfm3mtao94aow/branch/dev?svg=true)](https://ci.appveyor.com/project/NoobSaibot/templ/branch/dev)</td>
+                    <td>
+                        <a href="https://ci.appveyor.com/project/NoobSaibot/templ/branch/dev">
+                            <img src="https://ci.appveyor.com/api/projects/status/d5vpfm3mtao94aow/branch/dev?svg=true" />
+                        </a>
+                    </td>
                 </tr>
                 <tr>
                     <td>github actions:</td>
-                    <td>![Github Workflows](https://github.com/NoobSaibot/templ/workflows/windows-build/badge.svg)</td>
+                    <td><img src="https://github.com/NoobSaibot/templ/workflows/windows-build/badge.svg" /></td>
                 </tr>
             </table>
         </td>
@@ -43,15 +51,23 @@
             <table>
                 <tr>
                     <td>offene aufgaben:</td>
-                    <td>[![Github Aufgaben](https://img.shields.io/github/issues/NoobSaibot/templ)](https://github.com/NoobSaibot/templ/issues)</td>
+                    <td>
+                        <a href="https://github.com/NoobSaibot/templ/issues">
+                            <img src="https://img.shields.io/github/issues/NoobSaibot/templ" />
+                        </a>
+                    </td>
                 </tr>
                 <tr>
                     <td>code qualität:</td>
-                    <td>[![Codequalität](https://api.codacy.com/project/badge/Grade/f4e97144ea6d43b3a38fc34e9b5e50b7)](https://www.codacy.com/manual/NoobSaibot/templ?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=NoobSaibot/templ&amp;utm_campaign=Badge_Grade)</td>
+                    <td>
+                        <a href="https://www.codacy.com/manual/NoobSaibot/templ?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=NoobSaibot/templ&amp;utm_campaign=Badge_Grade">
+                            <img src="https://api.codacy.com/project/badge/Grade/f4e97144ea6d43b3a38fc34e9b5e50b7" />
+                        </a>
+                    </td>
                 </tr>
                 <tr>
                     <td>code zeilen:</td>
-                    <td>![Codezeilen](https://tokei.rs/b1/github/NoobSaibot/templ)</td>
+                    <td><img src="https://tokei.rs/b1/github/NoobSaibot/templ" /></td>
                 </tr>
             </table>
         </td>
