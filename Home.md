@@ -27,7 +27,7 @@
             <table>
                 <tr>
                     <td>travis build:</td>
-                    <td>
+                    <td align="right">
                         <a href="https://travis-ci.org/NoobSaibot/templ">
                             <img src="https://travis-ci.org/NoobSaibot/templ.svg?branch=dev" />
                         </a>
@@ -35,7 +35,7 @@
                 </tr>
                 <tr>
                     <td>appveyor build:</td>
-                    <td>
+                    <td align="right">
                         <a href="https://ci.appveyor.com/project/NoobSaibot/templ/branch/dev">
                             <img src="https://ci.appveyor.com/api/projects/status/d5vpfm3mtao94aow/branch/dev?svg=true" />
                         </a>
@@ -43,7 +43,9 @@
                 </tr>
                 <tr>
                     <td>github actions:</td>
-                    <td><img src="https://github.com/NoobSaibot/templ/workflows/windows-build/badge.svg" /></td>
+                    <td align="right">
+                        <img src="https://github.com/NoobSaibot/templ/workflows/windows-build/badge.svg" />
+                    </td>
                 </tr>
             </table>
         </td>
@@ -51,7 +53,7 @@
             <table>
                 <tr>
                     <td>offene aufgaben:</td>
-                    <td>
+                    <td align="right">
                         <a href="https://github.com/NoobSaibot/templ/issues">
                             <img src="https://img.shields.io/github/issues/NoobSaibot/templ" />
                         </a>
@@ -59,7 +61,7 @@
                 </tr>
                 <tr>
                     <td>code qualität:</td>
-                    <td>
+                    <td align="right">
                         <a href="https://www.codacy.com/manual/NoobSaibot/templ?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=NoobSaibot/templ&amp;utm_campaign=Badge_Grade">
                             <img src="https://api.codacy.com/project/badge/Grade/f4e97144ea6d43b3a38fc34e9b5e50b7" />
                         </a>
@@ -67,7 +69,7 @@
                 </tr>
                 <tr>
                     <td>code zeilen:</td>
-                    <td><img src="https://tokei.rs/b1/github/NoobSaibot/templ" /></td>
+                    <td align="right"><img src="https://tokei.rs/b1/github/NoobSaibot/templ" /></td>
                 </tr>
             </table>
         </td>
