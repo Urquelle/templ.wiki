@@ -16,14 +16,16 @@
 </p>
 
 ## status
-travis build: [![Travis Status](https://travis-ci.org/NoobSaibot/templ.svg?branch=dev)](https://travis-ci.org/NoobSaibot/templ)
-appveyor build: [![Build status](https://ci.appveyor.com/api/projects/status/d5vpfm3mtao94aow/branch/dev?svg=true)](https://ci.appveyor.com/project/NoobSaibot/templ/branch/dev)
-github actions: ![Github Workflows](https://github.com/NoobSaibot/templ/workflows/windows-build/badge.svg)
+
+travis build: [![Travis Status](https://travis-ci.org/NoobSaibot/templ.svg?branch=dev)](https://travis-ci.org/NoobSaibot/templ)  
+appveyor build: [![Build status](https://ci.appveyor.com/api/projects/status/d5vpfm3mtao94aow/branch/dev?svg=true)](https://ci.appveyor.com/project/NoobSaibot/templ/branch/dev)  
+github actions: ![Github Workflows](https://github.com/NoobSaibot/templ/workflows/windows-build/badge.svg)  
 
 ## statistik
-aktuell noch offene aufgaben: [![Github Aufgaben](https://img.shields.io/github/issues/NoobSaibot/templ)](https://github.com/NoobSaibot/templ/issues)
-code qualität: [![Codequalität](https://api.codacy.com/project/badge/Grade/f4e97144ea6d43b3a38fc34e9b5e50b7)](https://www.codacy.com/manual/NoobSaibot/templ?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=NoobSaibot/templ&amp;utm_campaign=Badge_Grade)
-code zeilen: ![Codezeilen](https://tokei.rs/b1/github/NoobSaibot/templ)
+
+aktuell noch offene aufgaben: [![Github Aufgaben](https://img.shields.io/github/issues/NoobSaibot/templ)](https://github.com/NoobSaibot/templ/issues)  
+code qualität: [![Codequalität](https://api.codacy.com/project/badge/Grade/f4e97144ea6d43b3a38fc34e9b5e50b7)](https://www.codacy.com/manual/NoobSaibot/templ?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=NoobSaibot/templ&amp;utm_campaign=Badge_Grade)  
+code zeilen: ![Codezeilen](https://tokei.rs/b1/github/NoobSaibot/templ)  
 
 ## einfaches beispiel
 
