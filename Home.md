@@ -17,15 +17,46 @@
 
 ## status
 
-travis build: [![Travis Status](https://travis-ci.org/NoobSaibot/templ.svg?branch=dev)](https://travis-ci.org/NoobSaibot/templ)  
-appveyor build: [![Build status](https://ci.appveyor.com/api/projects/status/d5vpfm3mtao94aow/branch/dev?svg=true)](https://ci.appveyor.com/project/NoobSaibot/templ/branch/dev)  
-github actions: ![Github Workflows](https://github.com/NoobSaibot/templ/workflows/windows-build/badge.svg)  
-
-## statistik
-
-offene aufgaben: [![Github Aufgaben](https://img.shields.io/github/issues/NoobSaibot/templ)](https://github.com/NoobSaibot/templ/issues)  
-code qualität: [![Codequalität](https://api.codacy.com/project/badge/Grade/f4e97144ea6d43b3a38fc34e9b5e50b7)](https://www.codacy.com/manual/NoobSaibot/templ?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=NoobSaibot/templ&amp;utm_campaign=Badge_Grade)  
-code zeilen: ![Codezeilen](https://tokei.rs/b1/github/NoobSaibot/templ)  
+<table>
+    <tr>
+        <th>status</th>
+        <th>statistik</th>
+    </tr>
+    <tr>
+        <td>
+            <table>
+                <tr>
+                    <td>travis build:</td>
+                    <td>[![Travis Status](https://travis-ci.org/NoobSaibot/templ.svg?branch=dev)](https://travis-ci.org/NoobSaibot/templ)</td>
+                </tr>
+                <tr>
+                    <td>appveyor build:</td>
+                    <td>[![Build status](https://ci.appveyor.com/api/projects/status/d5vpfm3mtao94aow/branch/dev?svg=true)](https://ci.appveyor.com/project/NoobSaibot/templ/branch/dev)</td>
+                </tr>
+                <tr>
+                    <td>github actions:</td>
+                    <td>![Github Workflows](https://github.com/NoobSaibot/templ/workflows/windows-build/badge.svg)</td>
+                </tr>
+            </table>
+        </td>
+        <td>
+            <table>
+                <tr>
+                    <td>offene aufgaben:</td>
+                    <td>[![Github Aufgaben](https://img.shields.io/github/issues/NoobSaibot/templ)](https://github.com/NoobSaibot/templ/issues)</td>
+                </tr>
+                <tr>
+                    <td>code qualität:</td>
+                    <td>[![Codequalität](https://api.codacy.com/project/badge/Grade/f4e97144ea6d43b3a38fc34e9b5e50b7)](https://www.codacy.com/manual/NoobSaibot/templ?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=NoobSaibot/templ&amp;utm_campaign=Badge_Grade)</td>
+                </tr>
+                <tr>
+                    <td>code zeilen:</td>
+                    <td>![Codezeilen](https://tokei.rs/b1/github/NoobSaibot/templ)</td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
 
 ## einfaches beispiel
 
