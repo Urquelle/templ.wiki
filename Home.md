@@ -73,6 +73,30 @@
                 </tr>
             </table>
         </td>
+        <td>
+            <table>
+                <tr>
+                    <td>commits seit release:</td>
+                    <td align="right">
+                        <a href="https://github.com/NoobSaibot/templ/commits/dev">
+                            <img src="https://img.shields.io/github/commits-since/NoobSaibot/templ/latest/dev" />
+                        </a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>editor:</td>
+                    <td align="right">
+                        <a href="https://neovim.io/">
+                            <img src="https://img.shields.io/badge/powered%20by-neovim-green" />
+                        </a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>platform:</td>
+                    <td align="right"><img src="https://img.shields.io/badge/platform-win-blue" /></td>
+                </tr>
+            </table>
+        </td>
     </tr>
 </table>
 
