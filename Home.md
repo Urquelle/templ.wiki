@@ -77,7 +77,7 @@
         <td>
             <table>
                 <tr>
-                    <td>seit release:</td>
+                    <td>commits:</td>
                     <td align="right">
                         <a href="https://github.com/NoobSaibot/templ/commits/dev">
                             <img src="https://img.shields.io/github/commits-since/NoobSaibot/templ/latest/dev" />
