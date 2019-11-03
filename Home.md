@@ -18,7 +18,7 @@
 <hr />
 
 <table>
-    <tbody width="100%">
+    <tbody style="width:100%;display:table;">
     <tr>
         <th>status</th>
         <th>statistik</th>
