@@ -18,7 +18,6 @@
 <hr />
 
 <table>
-    <tbody style="width:100%;display:table;">
     <tr>
         <th>status</th>
         <th>statistik</th>
@@ -75,7 +74,6 @@
             </table>
         </td>
     </tr>
-    </tbody>
 </table>
 
 ## einfaches beispiel
