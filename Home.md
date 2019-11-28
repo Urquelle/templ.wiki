@@ -194,6 +194,25 @@ main(int argc, char **argv) {
 {% endblock %}
 ```
 
+## json
+
+there's a simple, and built-in support for json which is implemented in the
+[src/json.cpp](https://github.com/NoobSaibot/templ/blob/dev/src/json.cpp). the
+`json_parse` method, will parse a given json string, and return a list `Json_Node **`
+of `Json_Node *` elements, which in return can be transformed into a `Templ_Var` and
+be given to the render method, as shown in the example below.
+
+```cpp
+    Json_Node **nodes = json_parse("{ \"Accept-Language\": \"en-US,en;q=0.8\", \"Host\": \"headers.jsontest.com\", \"Accept-Charset\": \"ISO-8859-1,utf-8;q=0.7,*;q=0.3\", \"Accept\": \"text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8\" }");
+    Templ *templ = templ_compile_string("{{ header[\"Accept-Language\"] }}: {{ header.Host }} in {{ header.Accept }}");
+
+    Templ_Var *http_header = templ_var("header", nodes[0]);
+    Templ_Vars http_vars = templ_vars();
+    templ_vars_add(&http_vars, http_header);
+
+    char *result = templ_render(templ, &http_vars);
+```
+
 ## unicode
 
 `templ` supports unicode with the utf-8 encoding for string literals as well as names. be aware though that right now only limited amount of transformation in filters is supported.
@@ -378,6 +397,8 @@ the following loop variables can be used inside a `for` loop:
 * loop.last
 * loop.length
 * loop.cycle
+* loop.depth
+* loop()
 
 ### block
 
@@ -406,7 +427,7 @@ additional templates can be included into a template. `include` statement suppor
 ### extends
 
 ```jinja2
-{% extends "<template>" %}
+{% extends "<template>" <if expr> %}
 ```
 
 ### filter
@@ -430,3 +451,47 @@ additional templates can be included into a template. `include` statement suppor
 {% raw %}
 {% endraw %}
 ```
+
+## filter
+
+ongoing process of implementing the vast amount of filters. the following filters are implemented in [dev](https://github.com/NoobSaibot/templ/tree/dev):
+
+* abs
+* attr
+* capitalize
+* center
+* default
+* dictsort
+* escape
+* filesizeformat
+* first
+* float
+* format
+* lower
+* truncate
+* upper
+
+## tests
+
+most of the tests present in the jinja2 spec are already implemented in [dev](https://github.com/NoobSaibot/templ/tree/dev).
+
+* callable
+* defined
+* devisibleby
+* equal
+* even
+* ge
+* gt
+* in
+* iterable
+* le
+* lt
+* mapping
+* ne
+* none
+* number
+* odd
+* sameas
+* sequence
+* string
+* undefined
