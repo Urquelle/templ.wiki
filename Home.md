@@ -101,6 +101,27 @@
     </tr>
 </table>
 
+table of contents
+=================
+
+   * [simple c++ example](#simple-c-example)
+   * [jinja template examples](#jinja-template-examples)
+   * [json](#json)
+   * [unicode](#unicode)
+   * [expressions](#expressions)
+      * [literals](#literals)
+   * [statements](#statements)
+      * [if](#if)
+      * [for](#for)
+      * [block](#block)
+      * [include](#include)
+      * [import](#import)
+      * [extends](#extends)
+      * [filter](#filter)
+      * [macro](#macro)
+      * [raw](#raw)
+   * [filter](#filter-1)
+   * [tests](#tests)
 
 ## simple c++ example
 
